@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus Links de Afiliado</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff6b6b, #f94d6a, #ff8e53);
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    a {
+      background: white;
+      color: #ff4b5c;
+      text-decoration: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      background: #ff4b5c;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌟 Meus Links de Afiliado 🌟</h1>
+  <p>Confira os melhores produtos que recomendo!</p>
+
+  <div class="links">
+    <a href="https://shopee.com.br/seu-link-de-afiliado" target="_blank">🛍️ Ofertas da Shopee</a>
+    <a href="https://mercadolivre.com.br/seu-link-de-afiliado" target="_blank">📦 Produtos do Mercado Livre</a>
+    <a href="https://instagram.com/seuusuario" target="_blank">📸 Meu Instagram</a>
+    <a href="https://t.me/seucanal" target="_blank">💬 Canal no Telegram</a>
+  </div>
+
+  <footer>
+    Feito com ❤️ por <strong>Seu Nome</strong>
+  </footer>
+</body>
+</html>
